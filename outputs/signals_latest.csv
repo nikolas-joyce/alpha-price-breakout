@@ -9730,3 +9730,6 @@ date,ticker,direction,alpha_name
 2026-11-23,SPY,-1,alpha_price_breakout
 2026-11-23,XLE,-1,alpha_price_breakout
 2026-11-23,XLF,-1,alpha_price_breakout
+2026-11-24,USO,-1,alpha_price_breakout
+2026-11-24,UUP,1,alpha_price_breakout
+2026-11-24,XLE,-1,alpha_price_breakout
