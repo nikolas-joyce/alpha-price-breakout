@@ -9735,3 +9735,6 @@ date,ticker,direction,alpha_name
 2026-11-24,XLE,-1,alpha_price_breakout
 2026-11-25,SLV,-1,alpha_price_breakout
 2026-11-27,TLT,1,alpha_price_breakout
+2026-12-01,UUP,1,alpha_price_breakout
+2026-12-02,HYG,-1,alpha_price_breakout
+2026-12-02,UUP,1,alpha_price_breakout
